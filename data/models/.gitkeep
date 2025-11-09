@@ -1,0 +1,7 @@
+# Keep this directory for model artifacts
+*.npy
+*.pkl
+*.bin
+*.txt
+*.json
+!.gitkeep

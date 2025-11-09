@@ -1,0 +1,11 @@
+product_id,name,category,brand,price,description
+P1001,Smartphone,Electronics,Apple,999,iPhone 14 Pro Max 256GB Purple 6.7inch OLED A16 Bionic 1 year warranty
+P1002,Laptop,Electronics,Dell,1299,Gaming Laptop 16GB RAM i7 processor 512GB SSD 15.6inch 2 year warranty
+P1003,Headphones,Electronics,Sony,199,Wireless Headphones black 20 hour battery noise cancelling
+P1004,Tablet,Electronics,Samsung,599,Galaxy Tab S8 128GB silver 11inch AMOLED Snapdragon 8 Gen1
+P1005,Smartwatch,Electronics,Apple,399,Apple Watch Series 8 GPS 45mm blue aluminum 1.9inch retina display
+P1006,Camera,Electronics,Canon,1499,DSLR Camera 24MP black 3inch LCD screen 18-55mm lens
+P1007,TV,Electronics,LG,899,Smart TV 55inch 4K OLED black HDR 120Hz 3 year warranty
+P1008,Speaker,Electronics,JBL,149,Bluetooth Speaker portable 12 hour battery waterproof red
+P1009,Monitor,Electronics,Dell,349,27inch 4K Monitor IPS panel 60Hz black HDMI DisplayPort
+P1010,Keyboard,Electronics,Logitech,79,Mechanical Keyboard RGB backlight blue switches wireless

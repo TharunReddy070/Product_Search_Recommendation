@@ -1,0 +1,3 @@
+# Keep this directory for processed data files
+*.csv
+!.gitkeep

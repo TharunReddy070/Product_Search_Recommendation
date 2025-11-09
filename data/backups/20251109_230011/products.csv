@@ -1,0 +1,11 @@
+product_id,name,price,warranty_years,eco_rating,supplier_id,manufacturer_country,stock_quantity,category,brand,description
+P2001,Running Shoes,89,1,A+,SUP001,Vietnam,150,Clothing,Generic,Product: Running Shoes
+P2002,T-Shirt,29,0,A,SUP002,Bangladesh,500,Clothing,Generic,Product: T-Shirt
+P2003,Jeans,59,0,B+,SUP001,India,200,Clothing,Generic,Product: Jeans
+P2004,Backpack,79,2,A+,SUP003,China,100,Uncategorized,Generic,Product: Backpack
+P2005,Water Bottle,19,1,A++,SUP004,USA,300,Uncategorized,Generic,Product: Water Bottle
+P2006,Yoga Mat,39,1,A,SUP002,China,80,Sports,Generic,Product: Yoga Mat
+P2007,Protein Powder,49,0,B,SUP005,USA,120,Uncategorized,Generic,Product: Protein Powder
+P2008,Dumbbell Set,129,3,A,SUP003,China,50,Uncategorized,Generic,Product: Dumbbell Set
+P2009,Resistance Bands,25,1,A+,SUP004,Taiwan,200,Uncategorized,Generic,Product: Resistance Bands
+P2010,Jump Rope,15,0,A,SUP002,China,400,Uncategorized,Generic,Product: Jump Rope

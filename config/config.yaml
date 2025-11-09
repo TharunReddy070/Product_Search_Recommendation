@@ -1,0 +1,112 @@
+# Configuration for Hyper-Personalized Search & Recommendation System
+
+# Data Generation Settings
+data:
+  num_products: 10000
+  num_users: 5000
+  num_interactions: 50000
+  num_queries: 1000
+  
+  # Paths
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  models_dir: "data/models"
+  
+  # Files
+  products_file: "products.csv"
+  users_file: "users.csv"
+  interactions_file: "interactions.csv"
+  queries_file: "queries.csv"
+
+# Feature Engineering
+features:
+  # Text Embeddings
+  embedding_model: "all-MiniLM-L6-v2"  # sentence-transformers model
+  embedding_dim: 384
+  max_seq_length: 128
+  
+  # Price bins
+  price_bins: [0, 20, 50, 100, 200, 500, 10000]
+  price_labels: ["very_cheap", "cheap", "moderate", "expensive", "very_expensive", "luxury"]
+  
+  # RFM
+  rfm_quantiles: 5
+
+# Models
+models:
+  # Semantic Search
+  semantic_search:
+    top_k: 100
+    similarity_metric: "cosine"
+    use_faiss: true
+    faiss_index_type: "IndexFlatIP"  # Inner Product for cosine similarity
+  
+  # Collaborative Filtering
+  collaborative_filtering:
+    algorithm: "SVD"  # or "ALS", "KNN"
+    n_factors: 100
+    n_epochs: 20
+    lr_all: 0.005
+    reg_all: 0.02
+    random_state: 42
+  
+  # Hybrid Ranking Model
+  ranking:
+    model_type: "lightgbm"  # or "xgboost"
+    params:
+      objective: "binary"
+      metric: "auc"
+      boosting_type: "gbdt"
+      num_leaves: 31
+      learning_rate: 0.05
+      feature_fraction: 0.9
+      bagging_fraction: 0.8
+      bagging_freq: 5
+      verbose: -1
+      n_estimators: 100
+      random_state: 42
+
+# Evaluation
+evaluation:
+  test_size: 0.2
+  val_size: 0.1
+  k_values: [5, 10, 20, 50]
+  
+  metrics:
+    - "precision_at_k"
+    - "recall_at_k"
+    - "ndcg_at_k"
+    - "map"
+    - "hit_rate"
+    - "auc"
+
+# API Settings
+api:
+  host: "0.0.0.0"
+  port: 8000
+  reload: true
+  workers: 1
+  
+  # Search defaults
+  default_top_k: 10
+  max_top_k: 100
+  
+  # Timeout
+  timeout: 30
+
+# UI Settings
+ui:
+  port: 8501
+  title: "🛍️ Hyper-Personalized Product Search"
+  page_icon: "🔍"
+  layout: "wide"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level} | {message}"
+  file: "logs/app.log"
+  rotation: "10 MB"
+
+# Random Seeds
+random_state: 42

@@ -1,0 +1,11 @@
+product_id,name,price,category,brand,description
+P3001,Gaming Laptop,1299,Electronics,Generic,Product: Gaming Laptop
+P3002,Running Shoes,89,Clothing,Generic,Product: Running Shoes
+P3003,Coffee Maker,149,Uncategorized,Generic,Product: Coffee Maker
+P3004,Office Chair,299,Home,Generic,Product: Office Chair
+P3005,Desk Lamp,45,Home,Generic,Product: Desk Lamp
+P3006,Wireless Mouse,35,Uncategorized,Generic,Product: Wireless Mouse
+P3007,USB-C Cable,19,Uncategorized,Generic,Product: USB-C Cable
+P3008,Phone Case,25,Electronics,Generic,Product: Phone Case
+P3009,Screen Protector,12,Uncategorized,Generic,Product: Screen Protector
+P3010,Power Bank,39,Uncategorized,Generic,Product: Power Bank

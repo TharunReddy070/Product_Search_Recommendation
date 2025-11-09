@@ -1,0 +1,13 @@
+user_id,age,gender,location,signup_date
+U5001,28,M,New York,2024-01-15
+U5002,34,F,Los Angeles,2024-02-20
+U5003,25,M,Chicago,2024-03-10
+U5004,42,F,Houston,2024-04-05
+U5005,31,M,Phoenix,2024-05-12
+U5006,29,F,Philadelphia,2024-06-18
+U5007,38,M,San Antonio,2024-07-22
+U5008,26,F,San Diego,2024-08-30
+U5009,45,M,Dallas,2024-09-14
+U5010,33,F,San Jose,2024-10-25
+U5011,27,M,Austin,2024-11-01
+U5012,36,F,Seattle,2024-11-05
